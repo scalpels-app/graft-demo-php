@@ -1,0 +1,24 @@
+body { font-family: ui-sans-serif, system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; color: #1c1917; background: #fafaf9; }
+.badge { display: inline-block; padding: .35rem .7rem; border-radius: 999px; font-weight: 600; font-size: .85rem; }
+.badge.php { background: #ede9fe; color: #5b21b6; }
+.badge.go { background: #cffafe; color: #155e75; }
+nav a { margin-right: 1rem; }
+.card { background: #fff; border: 1px solid #e7e5e4; border-radius: .75rem; padding: 1rem 1.25rem; margin: 1rem 0; }
+.status { background: #dcfce7; color: #166534; padding: .6rem 1rem; border-radius: .5rem; }
+.errors { background: #fee2e2; color: #991b1b; padding: .6rem 1rem; border-radius: .5rem; }
+ul.entries { list-style: none; padding: 0; }
+ul.entries li { border-bottom: 1px solid #f5f5f4; padding: .5rem 0; overflow-wrap: anywhere; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: .25rem 1rem; margin: 0; }
+dt { color: #78716c; }
+input, textarea { width: 100%; box-sizing: border-box; padding: .5rem; margin: .25rem 0 .75rem; border: 1px solid #d6d3d1; border-radius: .4rem; font: inherit; }
+button { padding: .5rem 1rem; border-radius: .4rem; border: 0; background: #1c1917; color: #fff; font: inherit; cursor: pointer; }
+small, .muted { color: #78716c; }
+nav form button.link { background: none; color: #2563eb; padding: 0; text-decoration: underline; }
+label.inline { display: block; margin-bottom: .75rem; }
+label.inline input { width: auto; margin: 0 .4rem 0 0; }
+.thanked { font-size: .75rem; padding: .1rem .45rem; border-radius: 999px; margin-left: .4rem; }
+.thanked.php { background: #ede9fe; color: #5b21b6; }
+.thanked.go { background: #cffafe; color: #155e75; }
+.runtime { font-size: .85rem; margin: .25rem 0 1rem; padding: .3rem .6rem; border-radius: 4px; display: inline-block; }
+.runtime.octane { background: #fef3c7; color: #92400e; }
+.runtime.classic { background: #e5e7eb; color: #374151; }
