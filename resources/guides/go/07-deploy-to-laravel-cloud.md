@@ -9,6 +9,8 @@ This site runs on Laravel Cloud as an ordinary Laravel Go app. No Docker.
 3. The Go repo's CI builds the pair, runs `graft:check` and the tests, then calls Cloud's deploy hook.
 4. Cloud builds and deploys. A rollback in Cloud rolls back both apps, because the PHP commit is part of the Go commit.
 
+A PHP push reaches production in about five minutes this way: a few seconds for the workflow, two to three for the Go repo's CI, and two for Cloud.
+
 ## Cloud settings
 
 | Setting | Value |
