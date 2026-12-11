@@ -1,5 +1,6 @@
+@php($guide = App\Support\Guide::for(request()))
 <nav>
-    <a href="/guestbook">Guestbook (PHP)</a><a href="/go/guestbook">Guestbook (Go)</a><a href="/account">Account (PHP)</a><a href="/go/account">Account (Go)</a>
+    <a href="/">Guide</a><a href="/guestbook">Guestbook (PHP)</a><a href="/{{ $guide->runtime }}/guestbook">Guestbook ({{ $guide->label() }})</a><a href="/account">Account (PHP)</a><a href="/{{ $guide->runtime }}/account">Account ({{ $guide->label() }})</a>
     @auth
         <form method="POST" action="{{ route('logout', absolute: false) }}" style="display:inline">@csrf<button type="submit" class="link">Log out {{ auth()->user()->name }}</button></form>
     @else

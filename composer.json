@@ -92,6 +92,11 @@
     "prefer-stable": true,
     "repositories": [
         {
+            "name": "graft",
+            "type": "vcs",
+            "url": "https://github.com/scalpels-app/graft-php"
+        },
+        {
             "type": "vcs",
             "url": "https://github.com/scalpels-app/graft-php"
         }

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c0cbed568027af669d0a34acc7de33fe",
+    "content-hash": "286aefdc5e44176506ede38e79c62531",
     "packages": [
         {
             "name": "brick/math",
@@ -1681,16 +1681,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.11",
+            "version": "2.10.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07"
+                "reference": "a5f8f142e6c17e01da2a1df5b4da00488cc77f47"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
-                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/a5f8f142e6c17e01da2a1df5b4da00488cc77f47",
+                "reference": "a5f8f142e6c17e01da2a1df5b4da00488cc77f47",
                 "shasum": ""
             },
             "require": {
@@ -1784,8 +1784,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-01T12:13:14+00:00",
-            "published-time": "2026-12-01T12:13:25+00:00"
+            "time": "2026-12-10T23:24:15+00:00",
+            "published-time": "2026-12-10T23:24:35+00:00"
         },
         {
             "name": "league/config",
@@ -3565,13 +3565,13 @@
             "version": "dev-main",
             "source": {
                 "type": "git",
-                "url": "git@github.com:scalpels-app/graft-php.git",
-                "reference": "4626cea89a9c569cce58cd012c3e171948de5722"
+                "url": "https://github.com/scalpels-app/graft-php.git",
+                "reference": "9583efe6a3d7da98d5ba6c3127f25eb51eb77c09"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scalpels-app/graft-php/zipball/4626cea89a9c569cce58cd012c3e171948de5722",
-                "reference": "4626cea89a9c569cce58cd012c3e171948de5722",
+                "url": "https://api.github.com/repos/scalpels-app/graft-php/zipball/9583efe6a3d7da98d5ba6c3127f25eb51eb77c09",
+                "reference": "9583efe6a3d7da98d5ba6c3127f25eb51eb77c09",
                 "shasum": ""
             },
             "require": {
@@ -3609,7 +3609,7 @@
                 "source": "https://github.com/scalpels-app/graft-php/tree/main",
                 "issues": "https://github.com/scalpels-app/graft-php/issues"
             },
-            "time": "2026-12-10T22:00:49+00:00"
+            "time": "2026-12-11T10:00:54+00:00"
         },
         {
             "name": "symfony/clock",
