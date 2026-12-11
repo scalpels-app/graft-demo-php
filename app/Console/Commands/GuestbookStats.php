@@ -10,7 +10,7 @@ use Scalpels\Graft\Ported;
 
 #[Signature('guestbook:stats')]
 #[Description('Show how many people signed the guestbook')]
-#[Ported(to: 'go', at: 'commands/guestbook_stats.go')]
+#[Ported(to: ['go', 'rust'], at: 'commands/guestbook_stats.go')]
 class GuestbookStats extends Command
 {
     /**

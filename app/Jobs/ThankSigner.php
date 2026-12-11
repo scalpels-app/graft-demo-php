@@ -7,7 +7,7 @@ use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Foundation\Queue\Queueable;
 use Scalpels\Graft\Ported;
 
-#[Ported(to: 'go', at: 'jobs/thank_signer.go')]
+#[Ported(to: ['go', 'rust'], at: 'jobs/thank_signer.go')]
 class ThankSigner implements ShouldQueue
 {
     use Queueable;

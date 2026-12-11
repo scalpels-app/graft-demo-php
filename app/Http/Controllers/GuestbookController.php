@@ -33,7 +33,7 @@ class GuestbookController extends Controller
     /**
      * Store a new guestbook entry and remember the signer's name in the session.
      */
-    #[Ported(to: 'go', at: 'handlers/guestbook/guestbook.go')]
+    #[Ported(to: ['go', 'rust'], at: 'handlers/guestbook/guestbook.go')]
     public function store(Request $request): RedirectResponse
     {
         $validated = $request->validate([

@@ -23,7 +23,7 @@ class LoginController extends Controller
     /**
      * Log the user in and send them where they were going.
      */
-    #[Ported(to: 'go', at: 'handlers/sessions/sessions.go')]
+    #[Ported(to: ['go', 'rust'], at: 'handlers/sessions/sessions.go')]
     public function store(Request $request): RedirectResponse
     {
         $credentials = $request->validate([
